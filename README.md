@@ -11,6 +11,12 @@ The lab explores common system logs, authentication logs, and service logs to di
 - Identify login events and system errors
 - Document troubleshooting workflows
 
+## Scenarios
+
+- Login activity investigation
+- Failed authentication attempts
+- System log analysis
+
 ## Environment
 
 Host: macOS
